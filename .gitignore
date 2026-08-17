@@ -1,0 +1,25 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Dataset
+data/
+*.zip
+
+# Model checkpoints
+models/
+*.pth
+*.pt
+*.ckpt
+
+# Results
+results/
+
+# Hugging Face cache
+.cache/
